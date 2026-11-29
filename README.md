@@ -1,35 +1,36 @@
-# JHSPEAK — Cyberpunk Portfolio
+# JHSPEAK — Portfolio
 
-Sitio estático adaptable a móvil, creado con HTML, CSS y JavaScript sin frameworks ni proceso de compilación.
+Sitio estático profesional construido con HTML, CSS y JavaScript, sin framework ni proceso de compilación.
 
-## Vista previa local
-Abre `index.html` en tu navegador. Para una prueba más fiel, puedes usar la extensión Live Server de VS Code.
+## Configuración
 
-## Personalización rápida
-1. Abre `index.html`.
-2. Cambia `jhspeak`, la biografía, los proyectos y los enlaces de redes sociales por tus datos.
-3. Busca `hello@example.com` y reemplázalo por tu correo público, o elimina el botón de contacto.
-4. Abre `style.css` y cambia las variables al principio de `:root` para ajustar colores.
-5. Para música, coloca un MP3 que tengas derecho a usar en `assets/` y edita `CONFIG` en `script.js`:
-   - `TRACK_URL: "assets/mi-cancion.mp3"`
-   - `TRACK_TITLE: "Título"`
-   - `TRACK_ARTIST: "Artista"`
+Toda la información personal, redes, ID de Discord, tecnologías y proyectos puede gestionarse desde `portfolio.config.json`.
 
-El reproductor no reproducirá audio hasta que configures un archivo. No subas canciones con copyright si no tienes permiso para distribuirlas.
+El valor principal de Discord es:
 
-## Publicación gratis con GitHub Pages
-1. Crea una cuenta en GitHub si no tienes una.
-2. Crea un repositorio público, por ejemplo `jhspeak-portfolio`.
-3. Sube `index.html`, `style.css`, `script.js`, `README.md` y la carpeta `assets` (si la usas) a la raíz del repositorio.
-4. En el repositorio, abre **Settings → Pages**.
-5. En **Build and deployment**, selecciona **Deploy from a branch**, elige `main` y `/ (root)`, y guarda.
-6. Espera a que GitHub Pages publique la web. La dirección será parecida a `https://TU-USUARIO.github.io/jhspeak-portfolio/`.
+```json
+"discordUserId": "1250995575932063878"
+```
 
-## Usar jhspeak.pntr.dev
-Para usar `jhspeak.pntr.dev` como dirección de esta web, el proveedor DNS tiene que permitir configurar un registro para apuntar al alojamiento. GitHub Pages normalmente requiere que el dominio esté configurado en la sección **Settings → Pages → Custom domain**, y que los registros DNS cumplan sus instrucciones. Los subdominios administrados por PNTR pueden tener limitaciones o reglas propias; no des por hecho que será compatible. Si PNTR no permite los registros requeridos, usa la URL `github.io` o un hosting que acepte tu configuración DNS.
+## Integración de Discord
 
-## Contador de visitas
-El contador incluido mide visitas desde el mismo navegador/dispositivo usando `localStorage`. No es un contador público global. Para un contador global necesitas integrar un servicio externo de analítica/contador.
+La presencia utiliza la API pública de [Lanyard](https://lanyard.rest/). Requiere que tu usuario esté registrado en el servicio y no puede mostrar datos privados ni garantizar presencia si el usuario no está monitorizado.
 
-## Redes sociales
-Los enlaces actuales son marcadores de posición. Edita sus `href` en `index.html` y añade tus perfiles reales. El enlace de Discord es solo el inicio de Discord; reemplázalo por tu invitación o perfil público adecuado.
+- Se actualiza cada 30 segundos.
+- Usa una solicitud HTTP y evita recargar la página.
+- Muestra carga, error y estado sin datos.
+- Nunca genera ni muestra actividad ficticia.
+
+## Desarrollo local
+
+Sirve el directorio con un servidor local:
+
+```bash
+python3 -m http.server 4173
+```
+
+Abre `http://localhost:4173`.
+
+## Publicación
+
+GitHub Pages puede publicar directamente el contenido de la rama configurada en Settings → Pages.
