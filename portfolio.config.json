@@ -1,0 +1,59 @@
+{
+  "profile": {
+    "name": "jhspeak",
+    "displayName": "jhspeak",
+    "specialty": "Developer & Discord Bot Developer",
+    "github": "https://github.com/jhspeak",
+    "discord": "jhspeak",
+    "discordUserId": "1250995575932063878",
+    "description": "Desarrollo software, automatización y bots de Discord con foco en crear herramientas útiles, mantenibles y orientadas a comunidad."
+  },
+  "lanyard": {
+    "apiBase": "https://api.lanyard.rest/v1/users",
+    "refreshSeconds": 30,
+    "timeoutSeconds": 12
+  },
+  "github": {
+    "username": "jhspeak",
+    "apiBase": "https://api.github.com",
+    "featuredRepos": ["moxiBot", "fakedeafen", "jhspeak", "Discord-Online-Forever"],
+    "maxRepos": 6
+  },
+  "technologies": [
+    "JavaScript", "Node.js", "Discord.js", "HTML5", "CSS3", "Git", "GitHub", "Minecraft Server Development"
+  ],
+  "projects": [
+    {
+      "name": "Moxi",
+      "description": "Bot multipropósito para Discord con música, moderación, utilidades sociales y personalización.",
+      "technologies": ["Discord.js", "Node.js", "JavaScript"],
+      "repo": "https://github.com/jhspeak/moxiBot",
+      "demo": "https://moxilab.me",
+      "icon": "M"
+    },
+    {
+      "name": "fakedeafen",
+      "description": "Herramienta para simular estados de voz y cámara en Discord sin alterar el estado local.",
+      "technologies": ["JavaScript", "Discord"],
+      "repo": "https://github.com/jhspeak/fakedeafen",
+      "demo": null,
+      "icon": "F"
+    },
+    {
+      "name": "Discord Online Forever",
+      "description": "Proyecto orientado a mantener disponible una presencia de Discord.",
+      "technologies": ["Discord", "JavaScript"],
+      "repo": "https://github.com/jhspeak/Discord-Online-Forever",
+      "demo": null,
+      "icon": "D"
+    },
+    {
+      "name": "is-a.dev",
+      "description": "Contribución al proyecto de subdominios is-a.dev para páginas personales en GitHub Pages.",
+      "technologies": ["GitHub", "HTML", "CSS"],
+      "repo": "https://github.com/jhspeak/jhspeak",
+      "demo": "https://is-a.dev",
+      "icon": "I"
+    }
+  ]
+}
